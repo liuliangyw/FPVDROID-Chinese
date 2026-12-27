@@ -9,9 +9,10 @@
 2. 将 `fpvdroid_zh.apk` 传到手机并点击安装。
 3. 若系统提示「禁止安装未知应用」，按提示允许当前文件管理器或浏览器安装应用后重试。
 4. 打开应用，界面即为中文。USB 适配器授权弹窗按正常流程允许即可。
-### 怎么下载？
-点击右侧的Releases里面的文件名进去选择后缀为.apk的文件下载即可<img width="698" height="439" alt="image" src="https://github.com/user-attachments/assets/130bdd4b-b3cd-4bbf-abeb-a2b2a0baa27b" />
-或者
+### 怎如何下载？
+点击右侧的Releases里面的文件名进去选择后缀为.apk的文件下载即可<img width="698" height="439" alt="image" src="https://github.com/user-attachments/assets/130bdd4b-b3cd-4bbf-abeb-a2b2a0baa27b" />  
+
+或者直接点击[这里](https://github.com/liuliangyw/FPVDROID-Chinese/releases/tag/%E5%AE%89%E8%A3%85%E5%8C%85)
 ### 关于签名
 
 本包使用自签名证书 `CN=fpvDROID ZH`（APK Signature Scheme v3，适用于 Android 10 及以上系统）。如需自行重新签名，可用附带的密钥文件 `fpvdroid_zh.jks`（别名 `fpvdroid`，密码 `123456`）；后续更新汉化版时以同一密钥签名即可覆盖安装。若改回官方原版，需先卸载汉化版。
